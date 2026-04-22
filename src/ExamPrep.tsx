@@ -17,7 +17,7 @@ const topics = [
         content: `HTML (HyperText Markup Language) is the standard language for creating web pages. It describes the structure of a webpage using elements represented by tags.
 
 Every HTML document follows this skeleton:
-
+<script>
 <!DOCTYPE html>
 <html lang="en">
   <head>
@@ -28,6 +28,8 @@ Every HTML document follows this skeleton:
     <!-- Visible content goes here -->
   </body>
 </html>
+</script>
+
 
 Key points:
 • <!DOCTYPE html> tells the browser this is HTML5
@@ -38,24 +40,37 @@ Key points:
       {
         title: "Common HTML Tags",
         content: `HEADINGS — <h1> to <h6> (h1 is largest, h6 smallest)
+<script>
 <h1>Main Heading</h1>
 <h2>Sub Heading</h2>
+</script>
+
 
 PARAGRAPHS & TEXT
+<script>
 <p>A paragraph of text.</p>
 <strong>Bold text</strong>
 <em>Italic text</em>
+</script>
+
 <br>  ← line break (self-closing)
 <hr>  ← horizontal rule
 
 LINKS
+<script>
 <a href="https://google.com">Click here</a>
 <a href="page2.html" target="_blank">Opens in new tab</a>
+</script>
+
 
 IMAGES
+<script>
 <img src="photo.jpg" alt="Description" width="300">
+</script>
+
 
 LISTS
+<script>
 <ul>  ← Unordered (bullets)
   <li>Item 1</li>
   <li>Item 2</li>
@@ -65,6 +80,8 @@ LISTS
   <li>First</li>
   <li>Second</li>
 </ol>
+</script>
+
 
 DIVS & SPANS
 <div> — block-level container (takes full width)
@@ -73,7 +90,7 @@ DIVS & SPANS
       {
         title: "HTML Tables",
         content: `Tables organise data into rows and columns.
-
+<script>
 <table>
   <tr>                    ← table row
     <th>Name</th>         ← table header (bold by default)
@@ -91,6 +108,8 @@ DIVS & SPANS
     <td>Software Eng.</td>
   </tr>
 </table>
+</script>
+
 
 Key attributes:
 • border="1" — adds visible border (old way; use CSS instead)
@@ -98,50 +117,45 @@ Key attributes:
 • rowspan="2" — cell spans 2 rows
 
 CSS for tables:
+<script>
 table { border-collapse: collapse; width: 100%; }
 th, td { padding: 10px; border: 1px solid #ccc; }
 th { background-color: #003366; color: white; }
-tr:nth-child(even) { background-color: #f2f2f2; \n</script>`,
+tr:nth-child(even) { background-color: #f2f2f2; }
+</script>
+
+`,
       },
+
       {
         title: "HTML Forms",
         content: `Forms collect user input and can send it to a server.
 
+Forms collect user input and can send it to a server.
+<script>
 <form action="submit.php" method="POST">
-
-  <!-- Text input -->
   <label for="name">Name:</label>
   <input type="text" id="name" name="name" placeholder="Your name">
 
-  <!-- Number input -->
   <input type="number" id="age" name="age" min="1" max="100">
-
-  <!-- Email input -->
   <input type="email" id="email" name="email">
-
-  <!-- Password -->
   <input type="password" id="pass" name="pass">
 
-  <!-- Radio buttons -->
   <input type="radio" name="gender" value="male"> Male
   <input type="radio" name="gender" value="female"> Female
 
-  <!-- Checkbox -->
   <input type="checkbox" name="agree" value="yes"> I agree
 
-  <!-- Dropdown -->
   <select name="course">
     <option value="cs">Computer Science</option>
     <option value="se">Software Eng.</option>
   </select>
 
-  <!-- Textarea -->
   <textarea name="message" rows="4" cols="40"></textarea>
-
-  <!-- Submit button -->
   <button type="submit">Submit</button>
-
 </form>
+</script>
+
 
 Important: method="GET" appends data to URL
            method="POST" sends data in request body (more secure)`,
@@ -202,30 +216,44 @@ THREE WAYS TO ADD CSS:
 ✅ Quick for one-off styles  ❌ Hard to maintain
 
 2. INTERNAL CSS — inside <style> tag in <head>
+<script>
 <head>
   <style>
     p { color: blue; font-size: 16px; }
   </style>
 </head>
+</script>
+
 ✅ Good for single-page styles
 
 3. EXTERNAL CSS — separate .css file linked with <link>
+<script>
 <head>
   <link rel="stylesheet" href="styles.css">
 </head>
+</script>
+
 ✅ Best practice — one file styles entire website
 
 CSS SYNTAX:
+<script>
 selector {
   property: value;
   property: value;
 }
+</script>
+
 
 Examples:
+<script>
 h1 { color: navy; font-size: 32px; }
 .btn { background-color: green; color: white; }
-#header { background-color: black; padding: 20px; \n</script>`,
+#header { background-color: black; padding: 20px; }
+</script>
+
+`,
       },
+
       {
         title: "Selectors, Colours & Units",
         content: `CSS SELECTORS:
@@ -247,12 +275,15 @@ color: rgba(255, 0, 0, 0.5); ← RGB + opacity
 color: hsl(0, 100%, 50%);    ← HSL
 
 CSS UNITS:
+<script>
 px  — pixels (fixed)             e.g. font-size: 16px
 %   — relative to parent         e.g. width: 50%
 em  — relative to parent font    e.g. margin: 2em
 rem — relative to root font      e.g. padding: 1rem
 vh  — viewport height            e.g. height: 100vh
-vw  — viewport width             e.g. width: 100vw`,
+vw  — viewport width             e.g. width: 100vw
+</script>
+`,
       },
       {
         title: "Box Model, Padding, Margin, Border",
@@ -272,6 +303,7 @@ vw  — viewport width             e.g. width: 100vw`,
 └─────────────────────────────┘
 
 EXAMPLES:
+<script>
 div {
   width: 300px;
   padding: 20px;           /* all 4 sides */
@@ -286,6 +318,8 @@ div {
 
   box-sizing: border-box;  /* padding included in width — USE THIS */
 }
+</script>
+
 
 DISPLAY PROPERTY:
 display: block;        ← full width, new line (div, p, h1)
@@ -300,12 +334,14 @@ display: flex;         ← flexbox layout`,
 
 .container {
   display: flex;
-  flex-direction: row;         /* row (default) | column */
-  justify-content: center;     /* horizontal alignment */
-  align-items: center;         /* vertical alignment */
-  flex-wrap: wrap;             /* wrap to next line */
-  gap: 16px;                   /* space between items */
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
 }
+</script>
+
 
 justify-content values:
   flex-start | flex-end | center | space-between | space-around
@@ -327,6 +363,8 @@ div {
   right: 0;
   bottom: 0;
 }
+</script>
+
 
 z-index: 10; ← controls stacking order (higher = on top)
 
@@ -344,15 +382,17 @@ background-position: center;`,
 body {
   font-family: 'Georgia', serif;
   font-size: 16px;
-  font-weight: bold;       /* normal | bold | 100–900 */
+  font-weight: bold;
   font-style: italic;
-  line-height: 1.6;        /* spacing between lines */
+  line-height: 1.6;
   letter-spacing: 2px;
-  text-align: center;      /* left | right | center | justify */
-  text-decoration: none;   /* underline | line-through | none */
-  text-transform: uppercase; /* lowercase | capitalize */
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
   color: #333;
 }
+</script>
+
 
 GOOGLE FONTS (external):
 <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
@@ -368,15 +408,11 @@ li:last-child  { color: gray; }       /* last item */
 tr:nth-child(odd) { background: #eee; }
 
 CSS TRANSITIONS (smooth changes):
-<script>
-button {
-  background-color: green;
-  transition: background-color 0.3s ease;
-}
 button:hover {
   background-color: darkgreen;
 }
 </script>`,
+
       },
     ],
   },
@@ -497,38 +533,53 @@ for (let i = 1; i <= 5; i++) {
 // Output: 1, 2, 3, 4, 5
 
 Printing only ODD numbers 1–9:
+<script>
 for (let i = 1; i <= 9; i += 2) {
   console.log(i);   // 1, 3, 5, 7, 9
 }
+</script>
+
 
 WHILE LOOP — runs as long as condition is true:
+<script>
 let count = 1;
 while (count <= 5) {
   console.log("While: " + count);
   count++;
 }
+</script>
+
 
 DO...WHILE LOOP — executes AT LEAST ONCE:
+<script>
 let x = 1;
 do {
   console.log("do...while: " + x);
   x++;
 } while (x <= 5);
+</script>
+
 
 Difference: do...while checks condition AFTER the block runs.
 Even if condition is false from the start, it runs once.
 
 FOR...OF LOOP — iterate over arrays (modern):
+<script>
 const fruits = ["Apple", "Mango", "Orange"];
 for (const fruit of fruits) {
   console.log(fruit);
 }
+</script>
+
 
 BREAK — exits loop entirely:
+<script>
 for (let i = 1; i <= 10; i++) {
   if (i === 5) break;       // stops at 4
   console.log(i);
 }
+</script>
+
 
 CONTINUE — skips current iteration:
 <script>
@@ -702,8 +753,7 @@ CHANGING ATTRIBUTES:
 const img = document.querySelector("img");
 img.setAttribute("src", "new-photo.jpg");
 img.getAttribute("alt");
-</script>`,
-
+</script>
 
 CREATING & ADDING ELEMENTS:
 <script>
@@ -734,8 +784,9 @@ form.addEventListener("submit", (e) => {
   // handle form data here
 });
 </script>`,
-`,
       },
+
+
       {
         title: "Math, Date & Validation",
         content: `MATH OBJECT:
@@ -767,8 +818,7 @@ now.getMinutes()     → 0–59
 now.getSeconds()     → 0–59
 now.toLocaleDateString()  → "4/20/2025"
 now.toLocaleTimeString()  → "10:30:00 AM"
-</script>`,
-
+</script>
 
 MODULUS OPERATOR (%):
 <script>
@@ -781,8 +831,7 @@ Check even/odd:
 <script>
 if (num % 2 === 0) { console.log("Even"); }
 else               { console.log("Odd");  }
-</script>`,
-
+</script>
 
 EMAIL VALIDATION (check for @ symbol):
 <script>
@@ -798,6 +847,7 @@ function validateEmail(email) {
 const isValid = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);
 </script>`,
       },
+
 
     ],
   },
@@ -1118,40 +1168,116 @@ function TopicPill({ topic, active, onClick }) {
   );
 }
 
+function CodeBlock({ code, lang = "javascript" }) {
+  // Clean up indentation: find min indentation of non-empty lines
+  const lines = code.split("\n");
+  const nonEmptyLines = lines.filter((line) => line.trim().length > 0);
+  const minIndent = nonEmptyLines.reduce((min, line) => {
+    const indent = line.match(/^ */)[0].length;
+    return indent < min ? indent : min;
+  }, Infinity);
+
+  const cleanedCode = lines
+    .map((line) => (line.trim().length > 0 ? line.slice(minIndent) : ""))
+    .join("\n")
+    .trim();
+
+  return (
+    <div className="code-window">
+      <div className="code-header">
+        <div className="code-dots">
+          <div className="code-dot red"></div>
+          <div className="code-dot yellow"></div>
+          <div className="code-dot green"></div>
+        </div>
+        <div className="code-lang">{lang}</div>
+      </div>
+      <pre className="code-body">{cleanedCode}</pre>
+    </div>
+  );
+}
+
 function NotesTab({ topic }) {
   const [open, setOpen] = useState(0);
+
+  // Helper to split content into text and code blocks
+  const renderContent = (content) => {
+    // Regex to find <script>...</script> blocks
+    const parts = content.split(/(<script>[\s\S]*?<\/script>)/g);
+    return parts.map((part, i) => {
+      if (part.startsWith("<script>")) {
+        const code = part.replace(/<\/?script>/g, "");
+        return <CodeBlock key={i} code={code} lang="javascript" />;
+      }
+      return (
+        <p key={i} style={{ margin: "10px 0", lineHeight: 1.6 }}>
+          {part}
+        </p>
+      );
+    });
+  };
+
   return (
-    <div>
+    <div className="notes-container">
       {topic.sections.map((sec, i) => (
-        <div key={i} style={{ marginBottom: 10, borderRadius: 10, overflow: "hidden", border: `1.5px solid ${i === open ? topic.border : "#e5e7eb"}` }}>
+        <div
+          key={i}
+          className="note-section"
+          style={{
+            marginBottom: "1.5rem",
+            borderRadius: "16px",
+            overflow: "hidden",
+            border: `1px solid ${i === open ? topic.border : "#e2e8f0"}`,
+            background: "white",
+            boxShadow: i === open ? "0 10px 25px -5px rgba(0, 0, 0, 0.1)" : "none",
+          }}
+        >
           <button
             onClick={() => setOpen(i === open ? -1 : i)}
             style={{
-              width: "100%", display: "flex", justifyContent: "space-between", alignItems: "center",
-              padding: "14px 18px", border: "none", cursor: "pointer", textAlign: "left",
-              background: i === open ? topic.color : "#f9fafb", fontFamily: "inherit",
+              width: "100%",
+              display: "flex",
+              justifyContent: "space-between",
+              alignItems: "center",
+              padding: "1.25rem 1.5rem",
+              border: "none",
+              cursor: "pointer",
+              textAlign: "left",
+              background: i === open ? topic.color : "#f8fafc",
+              transition: "all 0.3s ease",
             }}
           >
-            <span style={{ fontWeight: 700, fontSize: 15, color: i === open ? (topic.id === "css" ? "#1a1a1a" : "#fff") : "#1a1a1a" }}>
+            <span
+              style={{
+                fontWeight: 800,
+                fontSize: "1.1rem",
+                color: i === open ? (topic.id === "css" ? "#1e293b" : "#ffffff") : "#1e293b",
+              }}
+            >
               {sec.title}
             </span>
-            <span style={{ fontSize: 18, color: i === open ? (topic.id === "css" ? "#1a1a1a" : "#fff") : "#888", transform: i === open ? "rotate(180deg)" : "none", transition: "transform 0.2s" }}>▾</span>
+            <span
+              style={{
+                fontSize: "1.2rem",
+                transition: "transform 0.3s ease",
+                transform: i === open ? "rotate(180deg)" : "none",
+                color: i === open ? (topic.id === "css" ? "#1e293b" : "#ffffff") : "#64748b",
+              }}
+            >
+              ▾
+            </span>
           </button>
           {i === open && (
-            <pre style={{
-              margin: 0, padding: "18px 20px",
-              background: "#1e1e2e", color: "#cdd6f4",
-              fontSize: 13, lineHeight: 1.7, overflowX: "auto",
-              fontFamily: "'Courier New', monospace", whiteSpace: "pre-wrap", wordBreak: "break-word",
-            }}>
-              {sec.content}
-            </pre>
+            <div style={{ padding: "1.5rem", background: "#ffffff" }}>
+              {renderContent(sec.content)}
+            </div>
           )}
         </div>
       ))}
     </div>
   );
 }
+
 
 function QuizTab() {
   const [filter, setFilter] = useState("all");

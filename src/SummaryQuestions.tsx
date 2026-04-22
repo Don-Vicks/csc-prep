@@ -18,19 +18,14 @@ A background image is set on the <body> using CSS background-image.
 We make the image cover the full screen with background-size: cover.
 
 SAMPLE ANSWER:
-
+<script>
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <title>My Website</title>
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
+    * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
       background-image: url('background.jpg');
       background-size: cover;
@@ -39,52 +34,38 @@ SAMPLE ANSWER:
       font-family: Arial, sans-serif;
       min-height: 100vh;
     }
-
     nav {
       background-color: rgba(0, 0, 0, 0.75);
       padding: 15px 30px;
       display: flex;
       gap: 20px;
     }
-
     nav a {
       color: white;
       text-decoration: none;
       font-size: 18px;
       font-weight: bold;
     }
-
-    nav a:hover {
-      color: #FFD700;
-    }
-
-    .hero {
-      color: white;
-      text-align: center;
-      padding: 100px 20px;
-    }
-
-    .hero h1 {
-      font-size: 48px;
-    }
+    nav a:hover { color: #FFD700; }
+    .hero { color: white; text-align: center; padding: 100px 20px; }
+    .hero h1 { font-size: 48px; }
   </style>
 </head>
 <body>
-
   <nav>
     <a href="#">Home</a>
     <a href="#">About</a>
     <a href="#">Services</a>
     <a href="#">Contact</a>
   </nav>
-
   <div class="hero">
     <h1>Welcome to My Website</h1>
     <p>A simple site with a nav menu and background image.</p>
   </div>
-
 </body>
-</html>`,
+</html>
+</script>
+`,
   },
   {
     qNum: "Q1b-I/II/III/IV",
@@ -184,7 +165,7 @@ SAMPLE ANSWER:
 - Then change .style.backgroundColor and .innerHTML
 
 SAMPLE ANSWER:
-
+<script>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -209,10 +190,7 @@ SAMPLE ANSWER:
   </style>
 </head>
 <body>
-
-  <div id="myBox"
-       onmouseover="changeStyle()"
-       onmouseout="resetStyle()">
+  <div id="myBox" onmouseover="changeStyle()" onmouseout="resetStyle()">
     Hover over me!
   </div>
 
@@ -222,16 +200,16 @@ SAMPLE ANSWER:
       box.style.backgroundColor = "orange";
       box.innerHTML = "Mouse is HERE!";
     }
-
     function resetStyle() {
       const box = document.getElementById("myBox");
       box.style.backgroundColor = "lightblue";
       box.innerHTML = "Hover over me!";
     }
   </script>
-
 </body>
-</html>`,
+</html>
+</script>
+`,
   },
 
   // ═══════════════════════════════════════════════════════════════
@@ -1345,7 +1323,7 @@ This is a common exam question — make sure to show both
 and explain the different output clearly.
 
 SAMPLE ANSWER:
-
+<script>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -1353,76 +1331,48 @@ SAMPLE ANSWER:
   <title>break vs continue</title>
   <style>
     body { font-family: Arial, sans-serif; padding: 30px; }
-    .box {
-      background: #f9fafb; border: 1px solid #ccc;
-      border-radius: 8px; padding: 15px; margin: 15px 0;
-    }
-    .box h3 { margin-top: 0; color: #003366; }
-    .output { font-family: monospace; font-size: 15px;
-              line-height: 1.8; }
-    .skipped { color: #dc2626; text-decoration: line-through; }
-    .stopped { color: #888; font-style: italic; }
-    button { padding: 10px 20px; background: #003366;
-             color: white; border: none; border-radius: 5px;
-             cursor: pointer; margin: 5px; }
+    .box { background: #f9fafb; border: 1px solid #ccc; border-radius: 8px; padding: 15px; margin: 15px 0; }
+    .output { font-family: monospace; font-size: 15px; line-height: 1.8; }
+    button { padding: 10px 20px; background: #003366; color: white; border: none; border-radius: 5px; cursor: pointer; }
   </style>
 </head>
 <body>
-
   <h2>break vs continue in Loops</h2>
   <button onclick="showBreak()">Show BREAK</button>
   <button onclick="showContinue()">Show CONTINUE</button>
 
   <div class="box" id="breakOutput" style="display:none">
-    <h3>BREAK — stops the loop at 5</h3>
     <div class="output" id="breakContent"></div>
-    <p><em>break exits the loop completely when i = 5</em></p>
   </div>
 
   <div class="box" id="continueOutput" style="display:none">
-    <h3>CONTINUE — skips 5, loop carries on</h3>
     <div class="output" id="continueContent"></div>
-    <p><em>continue skips only i = 5, rest of loop runs</em></p>
   </div>
 
   <script>
-    // ── BREAK: exits loop entirely ────────────────
     function showBreak() {
       let html = "";
-
       for (let i = 1; i <= 10; i++) {
-        if (i === 5) {
-          html += "<span class='stopped'>→ i=5: BREAK hit! Loop exits completely.</span><br>";
-          break;  // Loop ends here
-        }
+        if (i === 5) break; 
         html += "i = " + i + "<br>";
       }
-
-      html += "<span class='stopped'>Code after loop continues...</span>";
-
       document.getElementById("breakContent").innerHTML = html;
       document.getElementById("breakOutput").style.display = "block";
     }
-
-    // ── CONTINUE: skips current iteration ────────
     function showContinue() {
       let html = "";
-
       for (let i = 1; i <= 10; i++) {
-        if (i === 5) {
-          html += "<span class='skipped'>i = 5 (SKIPPED by continue)</span><br>";
-          continue;  // Skip 5, go to next iteration
-        }
+        if (i === 5) continue; 
         html += "i = " + i + "<br>";
       }
-
       document.getElementById("continueContent").innerHTML = html;
       document.getElementById("continueOutput").style.display = "block";
     }
   </script>
-
 </body>
 </html>
+</script>
+
 
 KEY DIFFERENCE SUMMARY:
 break    → Output: 1, 2, 3, 4  (stops before 5)
@@ -1472,122 +1422,88 @@ export function SummaryQuestions() {
         <p style={{ margin: "8px 0 0", fontSize: 13, color: "#64748b" }}>
           Based directly on your uploaded past exam paper · All JS shown in full HTML context
         </p>
-      </div>
+      );
+    });
+  };
 
-      {/* Filter bar */}
-      <div style={{
-        background: "#fff",
-        borderBottom: "1px solid #e5e7eb",
-        padding: "14px 16px",
-        display: "flex", gap: 8, flexWrap: "wrap", justifyContent: "center",
-      }}>
-        {filters.map(f => (
-          <button key={f} onClick={() => { setFilter(f); setOpen(null); }} style={{
-            padding: "7px 16px", borderRadius: 20,
-            border: `1.5px solid ${filter === f ? "#0f172a" : "#d1d5db"}`,
-            background: filter === f ? "#0f172a" : "#fff",
-            color: filter === f ? "#fff" : "#555",
-            fontSize: 12, fontWeight: 700, cursor: "pointer",
-            fontFamily: "monospace", transition: "all 0.2s",
-          }}>{f}</button>
-        ))}
-        <span style={{ fontSize: 12, color: "#9ca3af", alignSelf: "center", fontFamily: "monospace" }}>
-          {filtered.length} question{filtered.length !== 1 ? "s" : ""}
-        </span>
-      </div>
+  return (
+    <div className="summary-root" style={{ padding: "10px 20px" }}>
+      <div style={{ maxWidth: 880, margin: "0 auto" }}>
+        {/* Intro */}
+        <div style={{ marginBottom: 30, textAlign: "center" }}>
+          <h2 style={{ fontSize: 32, fontWeight: 800, marginBottom: 12 }}>Specimen Questions & Answers</h2>
+          <p style={{ color: "#64748b", fontSize: 16 }}>
+            Consolidated answers from past papers and examiner guides.
+          </p>
+        </div>
 
-      {/* Questions */}
-      <div style={{ maxWidth: 860, margin: "0 auto", padding: "24px 16px 60px" }}>
-        {filtered.map((q, i) => {
-          const style = ts(q.topic);
-          const isOpen = open === i;
+        {/* Categories toggles / filter (Future feature) */}
+
+        {examQuestions.map((q, idx) => {
+          const isOpen = openId === idx;
+          const style = getTopicStyle(q.topic);
+
           return (
-            <div key={i} style={{
-              marginBottom: 14,
-              borderRadius: 12,
-              overflow: "hidden",
-              border: `1.5px solid ${isOpen ? style.border : "#e5e7eb"}`,
-              boxShadow: isOpen ? `0 4px 20px ${style.border}22` : "0 1px 3px rgba(0,0,0,0.06)",
-              transition: "all 0.25s",
-            }}>
-              {/* Question header */}
+            <div
+              key={idx}
+              style={{
+                marginBottom: 16,
+                borderRadius: 14,
+                overflow: "hidden",
+                border: `1.5px solid ${isOpen ? style.border : "#e2e8f0"}`,
+                boxShadow: isOpen ? "0 10px 25px -5px rgba(0,0,0,0.1)" : "none",
+                background: "white",
+              }}
+            >
               <button
-                onClick={() => setOpen(isOpen ? null : i)}
+                onClick={() => setOpenId(isOpen ? null : idx)}
                 style={{
-                  width: "100%", display: "flex", justifyContent: "space-between",
-                  alignItems: "flex-start", padding: "16px 20px",
-                  background: isOpen ? style.border : "#fff",
-                  border: "none", cursor: "pointer", textAlign: "left",
-                  transition: "background 0.25s",
+                  width: "100%",
+                  display: "flex",
+                  gap: 16,
+                  padding: "16px 20px",
+                  border: "none",
+                  cursor: "pointer",
+                  textAlign: "left",
+                  background: isOpen ? style.bg : "#fff",
+                  fontFamily: "inherit",
                 }}
               >
-                <div style={{ flex: 1, marginRight: 12 }}>
-                  {/* Top meta row */}
-                  <div style={{ display: "flex", gap: 8, marginBottom: 7, flexWrap: "wrap" }}>
+                {/* Meta info */}
+                <div style={{ display: "flex", flexDirection: "column", gap: 6, flex: 1 }}>
+                  <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
                     <span style={{
-                      background: isOpen ? "rgba(255,255,255,0.25)" : style.badge,
-                      color: "#fff", fontSize: 10, fontWeight: 800,
-                      padding: "3px 10px", borderRadius: 12, fontFamily: "monospace",
-                      letterSpacing: 1,
+                      padding: "3px 10px", borderRadius: 6,
+                      background: style.border, color: "#fff",
+                      fontSize: 10, fontWeight: 700, letterSpacing: 0.5,
                     }}>{q.qNum}</span>
-                    <span style={{
-                      background: isOpen ? "rgba(255,255,255,0.18)" : "#f3f4f6",
-                      color: isOpen ? "#fff" : "#374151",
-                      fontSize: 10, fontWeight: 700,
-                      padding: "3px 10px", borderRadius: 12, fontFamily: "monospace",
-                    }}>{q.topic}</span>
-                    <span style={{
-                      background: isOpen ? "rgba(255,255,255,0.18)" : "#fefce8",
-                      color: isOpen ? "#fff" : "#854d0e",
-                      fontSize: 10, fontWeight: 700,
-                      padding: "3px 10px", borderRadius: 12, fontFamily: "monospace",
-                    }}>{q.marks} marks</span>
+                    <span style={{ fontSize: 13, fontWeight: 600, color: style.border }}>{q.topic}</span>
+                    <span style={{ fontSize: 11, color: "#94a3b8" }}>— {q.marks} Marks</span>
                   </div>
-                  {/* Question text */}
                   <p style={{
-                    margin: 0, fontSize: 14.5, lineHeight: 1.55,
-                    fontWeight: 600,
-                    color: isOpen ? "#fff" : "#1a1a1a",
-                    whiteSpace: "pre-line",
+                    margin: 0, fontSize: 15, fontWeight: 700,
+                    lineHeight: 1.5, color: isOpen ? "#1e293b" : "#475569",
                   }}>{q.question}</p>
                 </div>
                 {/* Chevron */}
                 <span style={{
-                  fontSize: 20, color: isOpen ? "#fff" : "#9ca3af",
+                  fontSize: 20, color: isOpen ? style.border : "#cbd5e1",
                   transform: isOpen ? "rotate(180deg)" : "none",
-                  transition: "transform 0.25s", flexShrink: 0, marginTop: 2,
+                  transition: "transform 0.3s ease", flexShrink: 0,
                 }}>▾</span>
               </button>
 
-              {/* Answer panel */}
               {isOpen && (
-                <div style={{ borderTop: `1px solid ${style.border}44` }}>
+                <div style={{ padding: "0 20px 20px", background: "#fff" }}>
                   <div style={{
-                    background: "#111827",
-                    padding: "4px 16px 8px",
-                    display: "flex", alignItems: "center", gap: 8,
+                    marginBottom: 12, display: "flex", alignItems: "center", gap: 8,
+                    paddingTop: 10, borderTop: "1px solid #f1f5f9",
                   }}>
-                    <span style={{ fontSize: 10, color: "#4ade80", fontFamily: "monospace", fontWeight: 700, letterSpacing: 2 }}>
-                      ▶ SAMPLE ANSWER
-                    </span>
-                    <span style={{ fontSize: 10, color: "#6b7280", fontFamily: "monospace" }}>
-                      — expand to study
-                    </span>
+                    <span style={{ fontSize: 10, color: style.border, fontWeight: 800 }}>▶ SAMPLE ANSWER</span>
                   </div>
-                  <pre style={{
-                    margin: 0,
-                    padding: "20px 22px",
-                    background: "#1e1e2e",
-                    color: "#cdd6f4",
-                    fontSize: 12.5,
-                    lineHeight: 1.75,
-                    overflowX: "auto",
-                    fontFamily: "'Courier New', Courier, monospace",
-                    whiteSpace: "pre-wrap",
-                    wordBreak: "break-word",
-                  }}>
-                    {q.answer}
-                  </pre>
+                  <div className="answer-content">
+                    {renderAnswer(q.answer)}
+                  </div>
                 </div>
               )}
             </div>
@@ -1596,14 +1512,15 @@ export function SummaryQuestions() {
 
         {/* Footer tip */}
         <div style={{
-          marginTop: 24, padding: "16px 20px",
+          marginTop: 40, padding: "24px",
           background: "#f0fdf4", border: "1.5px solid #16a34a",
-          borderRadius: 10, fontSize: 13, color: "#166534", textAlign: "center",
+          borderRadius: 12, fontSize: 14, color: "#166534", textAlign: "center",
         }}>
           💡 <strong>Exam Tip:</strong> Answer Q1 compulsory, then pick any 3 from Q2–Q7.
-          Focus on questions worth the most marks first.
+          Focus on high-mark questions first.
         </div>
       </div>
     </div>
   );
 }
+
