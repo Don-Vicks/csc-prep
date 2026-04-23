@@ -1,4 +1,3 @@
-// @ts-nocheck
 import { useState } from "react";
 
 // ─── EXPECTED QUESTIONS WITH ANSWERS (direct from uploaded exam paper) ────────
@@ -11,7 +10,8 @@ const examQuestions = [
     qNum: "Q1a",
     marks: 7,
     topic: "HTML + CSS",
-    question: "Suppose you were given a task to create a simple website with a navigation menu and a background image. Provide the HTML and CSS code to achieve this.",
+    question:
+      "Suppose you were given a task to create a simple website with a navigation menu and a background image. Provide the HTML and CSS code to achieve this.",
     answer: `EXPLANATION:
 A navigation menu uses the <nav> tag with anchor links.
 A background image is set on the <body> using CSS background-image.
@@ -71,7 +71,8 @@ SAMPLE ANSWER:
     qNum: "Q1b-I/II/III/IV",
     marks: 10,
     topic: "HTML + CSS",
-    question: "Design a webpage with: (I) A header section with an ID, (II) Multiple paragraphs with different classes, (III) A button with a specific class, (IV) Use CSS to apply unique styles to each element based on its class or ID.",
+    question:
+      "Design a webpage with: (I) A header section with an ID, (II) Multiple paragraphs with different classes, (III) A button with a specific class, (IV) Use CSS to apply unique styles to each element based on its class or ID.",
     answer: `EXPLANATION:
 - ID selector in CSS uses # (e.g. #main-header)
 - Class selector uses . (e.g. .intro-text)
@@ -157,7 +158,8 @@ SAMPLE ANSWER:
     qNum: "Q1 (JS Event)",
     marks: 8,
     topic: "JavaScript",
-    question: "Write a JavaScript code snippet that uses the onmouseover event to change the background colour or text of an HTML element when a mouse pointer is moved over it.",
+    question:
+      "Write a JavaScript code snippet that uses the onmouseover event to change the background colour or text of an HTML element when a mouse pointer is moved over it.",
     answer: `EXPLANATION:
 - onmouseover fires when mouse enters the element
 - onmouseout fires when mouse leaves
@@ -219,7 +221,8 @@ SAMPLE ANSWER:
     qNum: "Q2a",
     marks: 7,
     topic: "HTML + CSS",
-    question: "Create an HTML table with 3 rows and 4 columns, and style it using CSS. Provide both the HTML code for the table structure and the CSS code for styling.",
+    question:
+      "Create an HTML table with 3 rows and 4 columns, and style it using CSS. Provide both the HTML code for the table structure and the CSS code for styling.",
     answer: `EXPLANATION:
 - <table> wraps everything
 - <tr> = table row
@@ -295,7 +298,8 @@ SAMPLE ANSWER:
     qNum: "Q2b",
     marks: 2,
     topic: "HTML",
-    question: "How do you add video and audio elements to an HTML webpage? Provide code snippets for both.",
+    question:
+      "How do you add video and audio elements to an HTML webpage? Provide code snippets for both.",
     answer: `EXPLANATION:
 HTML5 introduced <video> and <audio> tags natively.
 The controls attribute adds play/pause/volume buttons.
@@ -337,7 +341,8 @@ KEY ATTRIBUTES:
     qNum: "Q2c",
     marks: 6,
     topic: "CSS",
-    question: "Explain the three types of CSS styling with examples: (I) Inline CSS, (II) Internal CSS (Embedded CSS), (III) External CSS.",
+    question:
+      "Explain the three types of CSS styling with examples: (I) Inline CSS, (II) Internal CSS (Embedded CSS), (III) External CSS.",
     answer: `EXPLANATION:
 The three types differ in WHERE you write the CSS.
 
@@ -401,7 +406,8 @@ h1 {
     qNum: "Q3a",
     marks: 8,
     topic: "JavaScript",
-    question: "Write a JavaScript code that uses the modulus operator (%) to find the remainder of two numbers input by the user through an HTML form.",
+    question:
+      "Write a JavaScript code that uses the modulus operator (%) to find the remainder of two numbers input by the user through an HTML form.",
     answer: `EXPLANATION:
 - The modulus operator % returns the REMAINDER after division
 - Example: 10 % 3 = 1 (because 10 ÷ 3 = 3 remainder 1)
@@ -471,7 +477,8 @@ SAMPLE ANSWER:
     qNum: "Q3b",
     marks: 7,
     topic: "JavaScript",
-    question: "Write a JavaScript code that uses prompt() to collect user input, stores it in an array, and then displays the array elements.",
+    question:
+      "Write a JavaScript code that uses prompt() to collect user input, stores it in an array, and then displays the array elements.",
     answer: `EXPLANATION:
 - prompt() opens a dialog box asking the user for input
 - We use a for loop to call prompt() multiple times
@@ -545,7 +552,8 @@ SAMPLE ANSWER:
     qNum: "Q4a-I",
     marks: 4,
     topic: "JavaScript",
-    question: "Create a JavaScript program that demonstrates the use of Date functions.",
+    question:
+      "Create a JavaScript program that demonstrates the use of Date functions.",
     answer: `EXPLANATION:
 - new Date() creates a Date object with the current date and time
 - Methods like getFullYear(), getMonth() extract parts of the date
@@ -610,7 +618,8 @@ SAMPLE ANSWER:
     qNum: "Q4a-II",
     marks: 4,
     topic: "JavaScript",
-    question: "Create a JavaScript program that demonstrates the use of Math functions.",
+    question:
+      "Create a JavaScript program that demonstrates the use of Math functions.",
     answer: `EXPLANATION:
 - Math is a built-in JS object with mathematical constants and methods
 - Math.PI → the value of π (3.14159...)
@@ -676,7 +685,8 @@ SAMPLE ANSWER:
     qNum: "Q4 (Grade Calc)",
     marks: 7,
     topic: "JavaScript",
-    question: "Create a grade calculator in JavaScript that takes user input for marks and outputs the corresponding grade using a switch statement.",
+    question:
+      "Create a grade calculator in JavaScript that takes user input for marks and outputs the corresponding grade using a switch statement.",
     answer: `EXPLANATION:
 - We divide the score by 10 and use Math.floor() to get the "tens digit"
 - This digit becomes the switch key (9→A, 8→B, 7→C etc.)
@@ -764,7 +774,8 @@ SAMPLE ANSWER:
     qNum: "Q5a (Fix Odd Numbers)",
     marks: 7,
     topic: "JavaScript",
-    question: "Fix the JavaScript code below to correctly output odd numbers from 0–9:\ncount=2, while(count>10){ document.write('count + <br/>'), count++; }",
+    question:
+      "Fix the JavaScript code below to correctly output odd numbers from 0–9:\ncount=2, while(count>10){ document.write('count + <br/>'), count++; }",
     answer: `EXPLANATION — THE 4 BUGS:
 Bug 1: count = 2  →  should be 1 (first odd number)
 Bug 2: while (count > 10)  →  condition is backwards!
@@ -814,7 +825,8 @@ Loop stopped!`,
     qNum: "Q5b",
     marks: 8,
     topic: "JavaScript",
-    question: "Create a JavaScript code snippet that demonstrates the use of: (I) do...while loop, (II) for loop.",
+    question:
+      "Create a JavaScript code snippet that demonstrates the use of: (I) do...while loop, (II) for loop.",
     answer: `EXPLANATION:
 FOR LOOP — used when you know HOW MANY times to loop.
   Syntax:
@@ -939,7 +951,8 @@ const result = addNumbers(5, 3);  // result = 8
     qNum: "Q5b (Functions)",
     marks: 7,
     topic: "JavaScript",
-    question: "Create a JavaScript function that outputs 'Hello Mr Luwani Ishaya' when invoked. Then create an HTML Button that calls this function when clicked.",
+    question:
+      "Create a JavaScript function that outputs 'Hello Mr Luwani Ishaya' when invoked. Then create an HTML Button that calls this function when clicked.",
     answer: `EXPLANATION:
 - Define the function using the function keyword
 - The function uses alert() to display the message
@@ -1055,7 +1068,8 @@ Lifetime      | Whole script        | Only during function call`,
     qNum: "Q6a",
     marks: 8,
     topic: "JavaScript",
-    question: "Create a JavaScript code snippet that demonstrates the use of the three logical operators: AND(&&), OR(||) and NOT(!). Show examples of how each can be used in a conditional statement.",
+    question:
+      "Create a JavaScript code snippet that demonstrates the use of the three logical operators: AND(&&), OR(||) and NOT(!). Show examples of how each can be used in a conditional statement.",
     answer: `EXPLANATION:
 AND (&&) → BOTH conditions must be TRUE
 OR  (||) → AT LEAST ONE condition must be TRUE
@@ -1145,7 +1159,8 @@ SAMPLE ANSWER:
     qNum: "Q6b",
     marks: 8,
     topic: "JavaScript",
-    question: "Write a JavaScript function to validate the email input, checking for the presence of '@'. If the '@' symbol is missing, display an error message and prevent form submission.",
+    question:
+      "Write a JavaScript function to validate the email input, checking for the presence of '@'. If the '@' symbol is missing, display an error message and prevent form submission.",
     answer: `EXPLANATION:
 - indexOf("@") returns -1 if @ is NOT found in the string
 - Return false from the onsubmit handler to block submission
@@ -1234,7 +1249,8 @@ SAMPLE ANSWER:
     qNum: "Q7a",
     marks: 8,
     topic: "JavaScript",
-    question: "Create a JavaScript code snippet that will output: Level without SIWES, Level 1, Level 2, Level 4, Level 5.",
+    question:
+      "Create a JavaScript code snippet that will output: Level without SIWES, Level 1, Level 2, Level 4, Level 5.",
     answer: `EXPLANATION:
 Notice that Level 3 is MISSING — this is the SIWES
 (industrial training) year, so there is no academic level 3.
@@ -1314,7 +1330,8 @@ SAMPLE ANSWER:
     qNum: "Q7b",
     marks: 7,
     topic: "JavaScript",
-    question: "Create a JavaScript code snippet that illustrates the difference between the break and continue statements in loops, highlighting their distinct behaviour.",
+    question:
+      "Create a JavaScript code snippet that illustrates the difference between the break and continue statements in loops, highlighting their distinct behaviour.",
     answer: `EXPLANATION:
 break    → EXITS the loop completely. No more iterations.
 continue → SKIPS only the CURRENT iteration. Loop continues.
@@ -1353,7 +1370,7 @@ SAMPLE ANSWER:
     function showBreak() {
       let html = "";
       for (let i = 1; i <= 10; i++) {
-        if (i === 5) break; 
+        if (i === 5) break;
         html += "i = " + i + "<br>";
       }
       document.getElementById("breakContent").innerHTML = html;
@@ -1362,7 +1379,7 @@ SAMPLE ANSWER:
     function showContinue() {
       let html = "";
       for (let i = 1; i <= 10; i++) {
-        if (i === 5) continue; 
+        if (i === 5) continue;
         html += "i = " + i + "<br>";
       }
       document.getElementById("continueContent").innerHTML = html;
@@ -1383,144 +1400,230 @@ continue → Output: 1, 2, 3, 4, 6, 7, 8, 9, 10 (skips 5 only)`,
 // ─── TOPIC COLOURS ────────────────────────────────────────────────────────────
 const topicStyle = {
   "HTML + CSS": { bg: "#fff3f0", border: "#E44D26", badge: "#E44D26" },
-  "HTML":       { bg: "#fff3f0", border: "#E44D26", badge: "#E44D26" },
-  "CSS":        { bg: "#f0f4ff", border: "#264DE4", badge: "#264DE4" },
-  "JavaScript": { bg: "#fffde7", border: "#C8A000", badge: "#856400" },
+  HTML: { bg: "#fff3f0", border: "#E44D26", badge: "#E44D26" },
+  CSS: { bg: "#f0f4ff", border: "#264DE4", badge: "#264DE4" },
+  JavaScript: { bg: "#fffde7", border: "#C8A000", badge: "#856400" },
 };
 
 // ─── COMPONENT ────────────────────────────────────────────────────────────────
 export function SummaryQuestions() {
-  const [open, setOpen] = useState(null);
-  const [filter, setFilter] = useState("All");
+  const [open, setOpen] = useState<number | null>(null);
+  const [filter] = useState("All");
 
-  const filters = ["All", "HTML + CSS", "HTML", "CSS", "JavaScript"];
-  const filtered = filter === "All"
-    ? examQuestions
-    : examQuestions.filter(q => q.topic === filter);
+  const filtered =
+    filter === "All"
+      ? examQuestions
+      : examQuestions.filter((q) => q.topic === filter);
 
-  const ts = (topic) => topicStyle[topic] || topicStyle["JavaScript"];
+  const ts = (topic: string) =>
+    topicStyle[topic as keyof typeof topicStyle] || topicStyle["JavaScript"];
 
   return (
-    <div style={{
-      fontFamily: "'Georgia', serif",
-      minHeight: "100vh",
-      background: "#F8F8F6",
-      color: "#1C1C1A",
-    }}>
+    <div
+      style={{
+        fontFamily: "'Georgia', serif",
+        minHeight: "100vh",
+        background: "#F8F8F6",
+        color: "#1C1C1A",
+      }}
+    >
       {/* Header */}
-      <div style={{
-        background: "linear-gradient(135deg, #0f172a 0%, #1a3a5c 100%)",
-        padding: "30px 20px 24px",
-        textAlign: "center",
-      }}>
-        <div style={{ fontSize: 11, letterSpacing: 4, color: "#7dd3fc", fontFamily: "monospace", marginBottom: 6 }}>
+      <div
+        style={{
+          background: "linear-gradient(135deg, #0f172a 0%, #1a3a5c 100%)",
+          padding: "30px 20px 24px",
+          textAlign: "center",
+        }}
+      >
+        <div
+          style={{
+            fontSize: 11,
+            letterSpacing: 4,
+            color: "#7dd3fc",
+            fontFamily: "monospace",
+            marginBottom: 6,
+          }}
+        >
           NAUB · CSC 211/212 · END OF SEMESTER EXAM PREP
         </div>
-        <h1 style={{ margin: 0, fontSize: 24, fontWeight: 800, color: "#f1f5f9" }}>
+        <h1
+          style={{ margin: 0, fontSize: 24, fontWeight: 800, color: "#f1f5f9" }}
+        >
           Expected Questions & Sample Answers
         </h1>
         <p style={{ margin: "8px 0 0", fontSize: 13, color: "#64748b" }}>
-          Based directly on your uploaded past exam paper · All JS shown in full HTML context
+          Based directly on your uploaded past exam paper · All JS shown in full
+          HTML context
         </p>
-      );
-    });
-  };
+      </div>
 
-  return (
-    <div className="summary-root" style={{ padding: "10px 20px" }}>
-      <div style={{ maxWidth: 880, margin: "0 auto" }}>
-        {/* Intro */}
-        <div style={{ marginBottom: 30, textAlign: "center" }}>
-          <h2 style={{ fontSize: 32, fontWeight: 800, marginBottom: 12 }}>Specimen Questions & Answers</h2>
-          <p style={{ color: "#64748b", fontSize: 16 }}>
-            Consolidated answers from past papers and examiner guides.
-          </p>
-        </div>
+      <div className="summary-root" style={{ padding: "10px 20px" }}>
+        <div style={{ maxWidth: 880, margin: "0 auto" }}>
+          {/* Intro */}
+          <div style={{ marginBottom: 30, textAlign: "center" }}>
+            <h2 style={{ fontSize: 32, fontWeight: 800, marginBottom: 12 }}>
+              Specimen Questions & Answers
+            </h2>
+            <p style={{ color: "#64748b", fontSize: 16 }}>
+              Consolidated answers from past papers and examiner guides.
+            </p>
+          </div>
 
-        {/* Categories toggles / filter (Future feature) */}
+          {/* Categories toggles / filter (Future feature) */}
 
-        {examQuestions.map((q, idx) => {
-          const isOpen = openId === idx;
-          const style = getTopicStyle(q.topic);
+          {filtered.map((q, idx) => {
+            const isOpen = open === idx;
+            const style = ts(q.topic);
 
-          return (
-            <div
-              key={idx}
-              style={{
-                marginBottom: 16,
-                borderRadius: 14,
-                overflow: "hidden",
-                border: `1.5px solid ${isOpen ? style.border : "#e2e8f0"}`,
-                boxShadow: isOpen ? "0 10px 25px -5px rgba(0,0,0,0.1)" : "none",
-                background: "white",
-              }}
-            >
-              <button
-                onClick={() => setOpenId(isOpen ? null : idx)}
+            return (
+              <div
+                key={idx}
                 style={{
-                  width: "100%",
-                  display: "flex",
-                  gap: 16,
-                  padding: "16px 20px",
-                  border: "none",
-                  cursor: "pointer",
-                  textAlign: "left",
-                  background: isOpen ? style.bg : "#fff",
-                  fontFamily: "inherit",
+                  marginBottom: 16,
+                  borderRadius: 14,
+                  overflow: "hidden",
+                  border: `1.5px solid ${isOpen ? style.border : "#e2e8f0"}`,
+                  boxShadow: isOpen
+                    ? "0 10px 25px -5px rgba(0,0,0,0.1)"
+                    : "none",
+                  background: "white",
                 }}
               >
-                {/* Meta info */}
-                <div style={{ display: "flex", flexDirection: "column", gap: 6, flex: 1 }}>
-                  <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-                    <span style={{
-                      padding: "3px 10px", borderRadius: 6,
-                      background: style.border, color: "#fff",
-                      fontSize: 10, fontWeight: 700, letterSpacing: 0.5,
-                    }}>{q.qNum}</span>
-                    <span style={{ fontSize: 13, fontWeight: 600, color: style.border }}>{q.topic}</span>
-                    <span style={{ fontSize: 11, color: "#94a3b8" }}>— {q.marks} Marks</span>
+                <button
+                  onClick={() => setOpen(isOpen ? null : idx)}
+                  style={{
+                    width: "100%",
+                    display: "flex",
+                    gap: 16,
+                    padding: "16px 20px",
+                    border: "none",
+                    cursor: "pointer",
+                    textAlign: "left",
+                    background: isOpen ? style.bg : "#fff",
+                    fontFamily: "inherit",
+                  }}
+                >
+                  {/* Meta info */}
+                  <div
+                    style={{
+                      display: "flex",
+                      flexDirection: "column",
+                      gap: 6,
+                      flex: 1,
+                    }}
+                  >
+                    <div
+                      style={{ display: "flex", alignItems: "center", gap: 10 }}
+                    >
+                      <span
+                        style={{
+                          padding: "3px 10px",
+                          borderRadius: 6,
+                          background: style.border,
+                          color: "#fff",
+                          fontSize: 10,
+                          fontWeight: 700,
+                          letterSpacing: 0.5,
+                        }}
+                      >
+                        {q.qNum}
+                      </span>
+                      <span
+                        style={{
+                          fontSize: 13,
+                          fontWeight: 600,
+                          color: style.border,
+                        }}
+                      >
+                        {q.topic}
+                      </span>
+                      <span style={{ fontSize: 11, color: "#94a3b8" }}>
+                        — {q.marks} Marks
+                      </span>
+                    </div>
+                    <p
+                      style={{
+                        margin: 0,
+                        fontSize: 15,
+                        fontWeight: 700,
+                        lineHeight: 1.5,
+                        color: isOpen ? "#1e293b" : "#475569",
+                      }}
+                    >
+                      {q.question}
+                    </p>
                   </div>
-                  <p style={{
-                    margin: 0, fontSize: 15, fontWeight: 700,
-                    lineHeight: 1.5, color: isOpen ? "#1e293b" : "#475569",
-                  }}>{q.question}</p>
-                </div>
-                {/* Chevron */}
-                <span style={{
-                  fontSize: 20, color: isOpen ? style.border : "#cbd5e1",
-                  transform: isOpen ? "rotate(180deg)" : "none",
-                  transition: "transform 0.3s ease", flexShrink: 0,
-                }}>▾</span>
-              </button>
+                  {/* Chevron */}
+                  <span
+                    style={{
+                      fontSize: 20,
+                      color: isOpen ? style.border : "#cbd5e1",
+                      transform: isOpen ? "rotate(180deg)" : "none",
+                      transition: "transform 0.3s ease",
+                      flexShrink: 0,
+                    }}
+                  >
+                    ▾
+                  </span>
+                </button>
 
-              {isOpen && (
-                <div style={{ padding: "0 20px 20px", background: "#fff" }}>
-                  <div style={{
-                    marginBottom: 12, display: "flex", alignItems: "center", gap: 8,
-                    paddingTop: 10, borderTop: "1px solid #f1f5f9",
-                  }}>
-                    <span style={{ fontSize: 10, color: style.border, fontWeight: 800 }}>▶ SAMPLE ANSWER</span>
+                {isOpen && (
+                  <div style={{ padding: "0 20px 20px", background: "#fff" }}>
+                    <div
+                      style={{
+                        marginBottom: 12,
+                        display: "flex",
+                        alignItems: "center",
+                        gap: 8,
+                        paddingTop: 10,
+                        borderTop: "1px solid #f1f5f9",
+                      }}
+                    >
+                      <span
+                        style={{
+                          fontSize: 10,
+                          color: style.border,
+                          fontWeight: 800,
+                        }}
+                      >
+                        ▶ SAMPLE ANSWER
+                      </span>
+                    </div>
+                    <div className="answer-content">
+                      <pre
+                        style={{
+                          whiteSpace: "pre-wrap",
+                          margin: 0,
+                          fontFamily: "inherit",
+                        }}
+                      >
+                        {q.answer}
+                      </pre>
+                    </div>
                   </div>
-                  <div className="answer-content">
-                    {renderAnswer(q.answer)}
-                  </div>
-                </div>
-              )}
-            </div>
-          );
-        })}
+                )}
+              </div>
+            );
+          })}
 
-        {/* Footer tip */}
-        <div style={{
-          marginTop: 40, padding: "24px",
-          background: "#f0fdf4", border: "1.5px solid #16a34a",
-          borderRadius: 12, fontSize: 14, color: "#166534", textAlign: "center",
-        }}>
-          💡 <strong>Exam Tip:</strong> Answer Q1 compulsory, then pick any 3 from Q2–Q7.
-          Focus on high-mark questions first.
+          {/* Footer tip */}
+          <div
+            style={{
+              marginTop: 40,
+              padding: "24px",
+              background: "#f0fdf4",
+              border: "1.5px solid #16a34a",
+              borderRadius: 12,
+              fontSize: 14,
+              color: "#166534",
+              textAlign: "center",
+            }}
+          >
+            💡 <strong>Exam Tip:</strong> Answer Q1 compulsory, then pick any 3
+            from Q2–Q7. Focus on high-mark questions first.
+          </div>
         </div>
       </div>
     </div>
   );
 }
-

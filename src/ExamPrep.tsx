@@ -1340,7 +1340,7 @@ function QuizTab() {
                     borderRadius: 6, background: bg, border, color, fontSize: 13,
                     cursor: submitted ? "default" : "pointer", fontFamily: "inherit", lineHeight: 1.4, transition: "all 0.15s",
                   }}>
-                    <span style={{ fontWeight: 700, marginRight: 8, fontFamily: "monospace" }}>{["A","B","C","D"][oi]}.</span>
+                    <span style={{ fontWeight: 700, marginRight: 8, fontFamily: "monospace" }}>{["A", "B", "C", "D"][oi]}.</span>
                     {opt}{submitted && oi === q.answer && " ✓"}{submitted && oi === sel && oi !== q.answer && " ✗"}
                   </button>
                 );
@@ -1413,16 +1413,16 @@ function ExpectedTab() {
       {expectedQuestions.map((cat, i) => (
         <div key={i} style={{ marginBottom: 24 }}>
           <div style={{
-            background: ["#E44D26","#264DE4","#C8A000"][i], color: i === 1 ? "#fff" : "#fff",
+            background: ["#E44D26", "#264DE4", "#C8A000"][i], color: i === 1 ? "#fff" : "#fff",
             padding: "10px 18px", borderRadius: "8px 8px 0 0", fontWeight: 800, fontSize: 15,
             letterSpacing: 1,
           }}>
-            {["🏗️","🎨","⚡"][i]} {cat.category}
+            {["🏗️", "🎨", "⚡"][i]} {cat.category}
           </div>
           <div style={{ background: "#f9fafb", border: "1.5px solid #e5e7eb", borderTop: "none", borderRadius: "0 0 8px 8px", padding: "14px 18px" }}>
             {cat.questions.map((q, j) => (
               <div key={j} style={{ display: "flex", gap: 12, marginBottom: 10, alignItems: "flex-start" }}>
-                <span style={{ background: ["#E44D26","#264DE4","#C8A000"][i], color: "#fff", borderRadius: "50%", width: 22, height: 22, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 11, fontWeight: 700, flexShrink: 0, marginTop: 1 }}>{j+1}</span>
+                <span style={{ background: ["#E44D26", "#264DE4", "#C8A000"][i], color: "#fff", borderRadius: "50%", width: 22, height: 22, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 11, fontWeight: 700, flexShrink: 0, marginTop: 1 }}>{j + 1}</span>
                 <p style={{ margin: 0, fontSize: 14, lineHeight: 1.55, color: "#2c2c2a" }}>{q}</p>
               </div>
             ))}
@@ -1444,10 +1444,10 @@ export function ExamPrep() {
   const topic: any = topics.find(t => t.id === activeTopic);
 
   const tabs = [
-    { key: "notes",    label: "📖 Notes" },
-    { key: "code",     label: "💻 Key Code" },
+    { key: "notes", label: "📖 Notes" },
+    { key: "code", label: "💻 Key Code" },
     { key: "expected", label: "🎯 Expected Qs" },
-    { key: "quiz",     label: "✏️ Quiz" },
+    { key: "quiz", label: "✏️ Quiz" },
   ];
 
   return (
@@ -1489,10 +1489,10 @@ export function ExamPrep() {
 
       {/* Content */}
       <div style={{ maxWidth: 820, margin: "0 auto", padding: "24px 16px 60px" }}>
-        {activeTab === "notes"    && <NotesTab    topic={topic} />}
-        {activeTab === "code"     && <CodeTab />}
+        {activeTab === "notes" && <NotesTab topic={topic} />}
+        {activeTab === "code" && <CodeTab />}
         {activeTab === "expected" && <ExpectedTab />}
-        {activeTab === "quiz"     && <QuizTab />}
+        {activeTab === "quiz" && <QuizTab />}
       </div>
     </div>
   );
